@@ -24,7 +24,10 @@ That question takes me from production systems to agent tooling, and sometimes i
 | Project | What you'll find |
 | :--- | :--- |
 | **[Reactive Skills](https://reactive-skills.com)** | A runtime for agent skills. |
-| **[eventline](https://bytesbybrandon.github.io/eventline)** | A way to design systems around what happens. |
+| **[productline](https://bytesbybrandon.github.io/productline/)** | Describe a system once and see it from three sides. |
+| **[eventline](https://bytesbybrandon.github.io/productline/eventline/)** | A way to design systems around what happens. |
+| **[archline](https://bytesbybrandon.github.io/productline/archline/)** | Architecture diagrams you can trace back to the model. |
+| **[frontline](https://bytesbybrandon.github.io/productline/frontline/)** | Screens drawn from the same model. |
 | **[AXI Toolkit](https://bytesbybrandon.github.io/axis/)** | Command-line tools built for agents and people. |
 | **[Progressive Depth](https://bytequilt.github.io/progressive-depth/)** | Writing you can skim, read, or explore in depth. |
 | **[ByteQuilt](https://www.bytequilt.com/)** | The software ecosystem I'm helping build. |
